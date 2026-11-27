@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gregorius Dion Putro Herlambang | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="pill-nav-wrapper">
+    <nav class="pill-nav" id="pillNav">
+      <div class="nav-pill-bg" id="navPillBg">
+        <span class="nav-mascot" aria-hidden="true">
+          <span class="eye"></span>
+          <span class="eye"></span>
+        </span>
+      </div>
+      <a href="#home" class="nav-link active" data-target="home">Home</a>
+      <a href="#about" class="nav-link" data-target="about">About</a>
+      <a href="#projects" class="nav-link" data-target="projects">Projects</a>
+    </nav>
+  </div>
+
+  <div class="music-player" id="musicPlayer" role="region" aria-label="Pemutar musik">
+    <audio id="bgAudio" src="audio/music.mp3" preload="metadata" loop></audio>
+    <button class="mp-btn" id="mpToggle" type="button" aria-label="Putar musik">
+      <svg class="ic-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+      <svg class="ic-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 5h3.5a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm6.5 0H17a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-3.5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg>
+    </button>
+    <div class="mp-main">
+      <div class="mp-top">
+        <span class="mp-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="mp-title" id="mpTitle">Background Music</span>
+        <span class="mp-time"><span id="mpCur">0:00</span> / <span id="mpDur">0:00</span></span>
+      </div>
+      <input class="mp-seek" id="mpSeek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Posisi lagu" disabled>
+    </div>
+    <button class="mp-btn mp-mute" id="mpMute" type="button" aria-label="Matikan suara">
+      <svg class="ic-vol" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 10v4a1 1 0 0 0 1 1h3l4.3 3.6A1 1 0 0 0 13 17.8V6.2a1 1 0 0 0-1.7-.8L7 9H4a1 1 0 0 0-1 1zm13.5 2a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+      <svg class="ic-muted" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 10v4a1 1 0 0 0 1 1h3l4.3 3.6A1 1 0 0 0 13 17.8V6.2a1 1 0 0 0-1.7-.8L7 9H4a1 1 0 0 0-1 1zm12.3 .3 1.4-1.4 2.3 2.3 2.3-2.3 1.4 1.4-2.3 2.3 2.3 2.3-1.4 1.4-2.3-2.3-2.3 2.3-1.4-1.4 2.3-2.3z"/></svg>
+    </button>
+  </div>
+
+  <div class="dark-zone">
+    <div class="topo-overlay"></div>
+
+    <section id="home" class="hero">
+      <div class="hero-bg" style="background-image: url('img/hero.jpg');"></div>
+      <div class="hero-glow"></div>
+      <div class="hero-vignette"></div>
+      <div class="hero-content reveal">
+        <span class="hero-badge">PENS • Politeknik Elektronika Negeri Surabaya</span>
+        <h1 class="hero-title">WELCOME TO MY<br>PORTFOLIO</h1>
+        <p class="hero-sub">Gregorius Dion Putro Herlambang</p>
+
+        <div class="hero-skills">
+          <span>PHP &amp; Web App</span>
+          <span>Java OOP</span>
+          <span>IoT &amp; Hardware</span>
+          <span>Visual Novel</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#about" class="btn btn-primary">Explore About</a>
+          <a href="#projects" class="btn btn-dark">View Projects</a>
+        </div>
+
+        <a href="#about" class="hero-scroll-hint">Scroll to About Me ↓</a>
+      </div>
+    </section>
+
+    <section id="about" class="container section-block">
+      <h2 class="section-title reveal">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <p class="about-hi">Hi, I'm</p>
+          <h3 class="about-name">Gregorius Dion Putro Herlambang</h3>
+          <div class="btn-group">
+            <a href="#projects" class="btn btn-primary">&lt;&gt; View Projects</a>
+            <a href="#skills" class="btn btn-dark">★ Skills</a>
+          </div>
+        </div>
+
+        <div class="about-center reveal">
+          <div class="portrait-stage">
+            <span class="portrait-initial">GD</span>
+            <img src="img/hero.jpg" alt="Foto Dion" class="portrait-base" onerror="this.style.display='none'">
+          </div>
+        </div>
+
+        <div class="about-right reveal">
+          <p class="about-desc">Mahasiswa Politeknik Elektronika Negeri Surabaya (PENS) yang suka membangun hal-hal nyata: aplikasi web full-stack, game visual novel, sampai alat IoT untuk riset PKM.</p>
+          <p class="about-desc">Aku senang menyelesaikan proyek dari ide sampai jadi produk yang bisa dipakai.</p>
+        </div>
+      </div>
+
+      <div class="edu-exp-grid">
+        <div class="edu-col reveal">
+          <h3 class="col-heading">Education</h3>
+          <div class="timeline-list">
+            <div class="timeline-card">
+              <span class="step-badge">1</span>
+              <div class="school-logo logo-fallback">P</div>
+              <div class="timeline-info">
+                <h4>Politeknik Elektronika Negeri Surabaya</h4>
+                <p>Program vokasi bidang teknologi &amp; multimedia</p>
+                <span class="tag-pill">Mahasiswa Aktif</span>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="col-heading col-heading-gap" id="skills">Skills</h3>
+          <div class="skill-wrap">
+            <span class="skill-chip">PHP</span>
+            <span class="skill-chip">MySQL / SQL</span>
+            <span class="skill-chip">HTML · CSS · JS</span>
+            <span class="skill-chip">C</span>
+            <span class="skill-chip">Java OOP</span>
+            <span class="skill-chip">Ren'Py</span>
+            <span class="skill-chip">ESP32 / IoT</span>
+            <span class="skill-chip">3D Design</span>
+          </div>
+        </div>
+
+        <div class="exp-col reveal">
+          <h3 class="col-heading">Experience</h3>
+          <div class="timeline-list">
+            <div class="timeline-card">
+              <div class="timeline-info">
+                <h4>Web &amp; Full-Stack Developer</h4>
+                <p>PartKu marketplace, aplikasi manajemen restoran, website belajar pemrograman C</p>
+                <span class="tag-pill">Web Engineering</span>
+              </div>
+            </div>
+
+            <div class="timeline-card">
+              <div class="timeline-info">
+                <h4>Creative &amp; Game Builder</h4>
+                <p>Visual novel Ren'Py, narasi bercabang bertema budaya Jawa</p>
+                <span class="tag-pill">Creative Digital</span>
+              </div>
+            </div>
+
+            <div class="timeline-card">
+              <div class="timeline-info">
+                <h4>Peneliti PKM &amp; Panitia Event</h4>
+                <p>Hydropoint (PKM 2026) dan perencanaan PENS NextGen Hackathon 2027</p>
+                <span class="tag-pill">Research &amp; Event</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="folders-row reveal">
+        <a href="#projects" class="glass-folder">
+          <div class="folder-back"></div>
+          <div class="folder-papers">
+            <span class="paper p1 paper-art a1">&lt;/&gt;</span>
+            <span class="paper p2 paper-art a2">PHP</span>
+            <span class="paper p3 paper-art a3">C</span>
+          </div>
+          <div class="folder-front">
+            <div>
+              <span class="folder-count">3</span>
+              <span class="folder-label">Web Apps</span>
+            </div>
+            <span class="folder-dots">•••</span>
+          </div>
+        </a>
+
+        <a href="#projects" class="glass-folder">
+          <div class="folder-back"></div>
+          <div class="folder-papers">
+            <span class="paper p1 paper-art a2">★</span>
+            <span class="paper p2 paper-art a1">VN</span>
+          </div>
+          <div class="folder-front">
+            <div>
+              <span class="folder-count">2</span>
+              <span class="folder-label">Visual Novels</span>
+            </div>
+            <span class="folder-dots">•••</span>
+          </div>
+        </a>
+
+        <a href="#projects" class="glass-folder">
+          <div class="folder-back"></div>
+          <div class="folder-papers">
+            <span class="paper p1 paper-art a3"><img src="img/cover/hydropoint.png" alt="Hydropoint" onerror="this.style.display=\'none\'"></span>
+            <span class="paper p2 paper-art a1">IoT</span>
+          </div>
+          <div class="folder-front">
+            <div>
+              <span class="folder-count">2</span>
+              <span class="folder-label">Research &amp; Event</span>
+            </div>
+            <span class="folder-dots">•••</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <div class="giant-banner">
+      <span>PORTFOLIO</span>
+    </div>
+  </div>
+
+  <div class="light-zone">
+    <div class="topo-light-overlay"></div>
+
+    <section id="projects" class="container section-block">
+      <h2 class="section-title light-title reveal">Projects</h2>
+
+      <div class="gp-grid reveal">
+        <article class="gp-card">
+          <div class="gp-thumb t1"><img src="img/cover/hydropoint.png" alt="Hydropoint" onerror="this.style.display=\'none\'"></div>
+          <div class="gp-body">
+            <span class="gp-tag">IoT • PKM 2026</span>
+            <h4>Hydropoint</h4>
+            <p>Sistem pemurnian air hujan pintar bertenaga surya dengan ESP32, filtrasi bertahap, UV, dan monitoring IoT, ditujukan untuk wilayah 3T.</p>
+          </div>
+        </article>
+
+        <article class="gp-card">
+          <div class="gp-thumb t2"><img src="img/cover/ent.png" alt="PartKu" onerror="this.style.display=\'none\'"></div>
+          <div class="gp-body">
+            <span class="gp-tag">PHP • MySQL</span>
+            <h4>Member of ENT</h4>
+            <p>Menjadi anggota tim jurnalistik di ENT.</p>
+          </div>
+        </article>
+
+        <article class="gp-card gp-video">
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/nyW8v51Wc8A?si=u5-7ht-KcvZzCWYN" title="YouTube video player" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="gp-body">
+            <span class="gp-tag">Video</span>
+            <h4>Video Showcase</h4>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      &copy; 2026 Gregorius Dion Putro Herlambang • All Rights Reserved.
+    </footer>
+  </div>
+
+  <script>
+    const navLinks = document.querySelectorAll('.nav-link');
+    const pillBg = document.getElementById('navPillBg');
+
+    function movePill(el) {
+      if (!el || !pillBg) return;
+      pillBg.style.width = el.offsetWidth + 'px';
+      pillBg.style.transform = `translateX(${el.offsetLeft - 6}px)`;
+      navLinks.forEach(l => l.classList.remove('active'));
+      el.classList.add('active');
+    }
+
+    const current = () => document.querySelector('.nav-link.active') || navLinks[0];
+    window.addEventListener('load', () => movePill(current()));
+    window.addEventListener('resize', () => movePill(current()));
+    navLinks.forEach(l => l.addEventListener('click', () => movePill(l)));
+
+    const sectionIds = ['home', 'about', 'projects'];
+    window.addEventListener('scroll', () => {
+      const pos = window.scrollY + 260;
+      sectionIds.forEach(id => {
+        const sec = document.getElementById(id);
+        if (sec && pos >= sec.offsetTop && pos < sec.offsetTop + sec.offsetHeight) {
+          const link = document.querySelector(`.nav-link[data-target="${id}"]`);
+          if (link && !link.classList.contains('active')) movePill(link);
+        }
+      });
+    });
+
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    const audio = document.getElementById('bgAudio');
+    const mpToggle = document.getElementById('mpToggle');
+    const mpMute = document.getElementById('mpMute');
+    const mpSeek = document.getElementById('mpSeek');
+    const mpCur = document.getElementById('mpCur');
+    const mpDur = document.getElementById('mpDur');
+    const mpTitle = document.getElementById('mpTitle');
+    const player = document.getElementById('musicPlayer');
+    let seeking = false;
+
+    const fmt = t => {
+      if (!isFinite(t)) return '0:00';
+      const m = Math.floor(t / 60), s = Math.floor(t % 60);
+      return m + ':' + String(s).padStart(2, '0');
+    };
+    const paint = () => {
+      const max = parseFloat(mpSeek.max) || 1;
+      mpSeek.style.setProperty('--p', (mpSeek.value / max * 100) + '%');
+    };
+
+    audio.addEventListener('loadedmetadata', () => {
+      mpSeek.max = audio.duration;
+      mpSeek.disabled = false;
+      mpDur.textContent = fmt(audio.duration);
+      paint();
+    });
+    audio.addEventListener('timeupdate', () => {
+      if (seeking) return;
+      mpSeek.value = audio.currentTime;
+      mpCur.textContent = fmt(audio.currentTime);
+      paint();
+    });
+    audio.addEventListener('error', () => {
+      mpTitle.textContent = 'File audio belum ditemukan';
+      player.classList.add('mp-error');
+    });
+    audio.addEventListener('play',  () => { player.classList.add('playing');    mpToggle.setAttribute('aria-label', 'Jeda musik'); });
+    audio.addEventListener('pause', () => { player.classList.remove('playing'); mpToggle.setAttribute('aria-label', 'Putar musik'); });
+
+    mpToggle.addEventListener('click', () => {
+      if (audio.paused) audio.play().catch(() => {}); else audio.pause();
+    });
+    mpMute.addEventListener('click', () => {
+      audio.muted = !audio.muted;
+      player.classList.toggle('muted', audio.muted);
+      mpMute.setAttribute('aria-label', audio.muted ? 'Nyalakan suara' : 'Matikan suara');
+    });
+    mpSeek.addEventListener('input', () => {
+      seeking = true;
+      mpCur.textContent = fmt(mpSeek.value);
+      paint();
+    });
+    mpSeek.addEventListener('change', () => {
+      audio.currentTime = parseFloat(mpSeek.value);
+      seeking = false;
+    });
+  </script>
+
+</body>
+</html>
