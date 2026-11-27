@@ -1,0 +1,164 @@
+<?xml version="1.0"?>
+<!DOCTYPE wml PUBLIC "-//WAPFORUM//DTD WML 1.1//EN" "http://www.wapforum.org/DTD/wml_1.1.xml">
+<wml>
+
+  <card id="home" title="Portfolio">
+    <p align="center">
+      <b>WELCOME TO MY PORTFOLIO</b><br/>
+      Gregorius Dion Putro Herlambang<br/>
+      PENS - Politeknik Elektronika Negeri Surabaya
+    </p>
+    <p>
+      PHP &amp; Web App, Java OOP, IoT &amp; Hardware, Visual Novel
+    </p>
+    <p>
+      <a href="#about">About Me</a><br/>
+      <a href="#projects">Projects</a>
+    </p>
+  </card>
+
+  <card id="about" title="About Me">
+    <p>
+      Hi, I'm <b>Gregorius Dion Putro Herlambang</b>.
+    </p>
+    <p>
+      Mahasiswa Politeknik Elektronika Negeri Surabaya (PENS) yang suka membangun hal-hal nyata: aplikasi web full-stack, game visual novel, sampai alat IoT untuk riset PKM.
+    </p>
+    <p>
+      Aku senang menyelesaikan proyek dari ide sampai jadi produk yang bisa dipakai.
+    </p>
+    <p>
+      <a href="#edu">Education</a><br/>
+      <a href="#skills">Skills</a><br/>
+      <a href="#exp">Experience</a><br/>
+      <a href="#home">Home</a>
+    </p>
+  </card>
+
+  <card id="edu" title="Education">
+    <p>
+      <b>Politeknik Elektronika Negeri Surabaya</b><br/>
+      Program vokasi bidang teknologi &amp; multimedia<br/>
+      [Mahasiswa Aktif]
+    </p>
+    <p>
+      <a href="#about">Kembali</a>
+    </p>
+  </card>
+
+  <card id="skills" title="Skills">
+    <p>
+      - PHP<br/>
+      - MySQL / SQL<br/>
+      - HTML, CSS, JS<br/>
+      - C<br/>
+      - Java OOP<br/>
+      - Ren'Py<br/>
+      - ESP32 / IoT<br/>
+      - 3D Design
+    </p>
+    <p>
+      <a href="#about">Kembali</a>
+    </p>
+  </card>
+
+  <card id="exp" title="Experience">
+    <p>
+      <b>Web &amp; Full-Stack Developer</b><br/>
+      PartKu marketplace, aplikasi manajemen restoran, website belajar pemrograman C<br/>
+      [Web Engineering]
+    </p>
+    <p>
+      <b>Creative &amp; Game Builder</b><br/>
+      Visual novel Ren'Py, narasi bercabang bertema budaya Jawa<br/>
+      [Creative Digital]
+    </p>
+    <p>
+      <b>Peneliti PKM &amp; Panitia Event</b><br/>
+      Hydropoint (PKM 2026) dan perencanaan PENS NextGen Hackathon 2027<br/>
+      [Research &amp; Event]
+    </p>
+    <p>
+      <a href="#about">Kembali</a>
+    </p>
+  </card>
+
+  <card id="projects" title="Projects">
+    <p>
+      <a href="#p1">1. Hydropoint</a><br/>
+      <a href="#p2">2. PartKu</a><br/>
+      <a href="#p3">3. Struk App</a><br/>
+      <a href="#p4">4. Belajar C Interaktif</a><br/>
+      <a href="#p5">5. Echoes of Starfall</a><br/>
+      <a href="#p6">6. Rebut Payung Aryo Blitar</a><br/>
+      <a href="#p7">7. PENS NextGen Hackathon</a>
+    </p>
+    <p>
+      <a href="#home">Home</a>
+    </p>
+  </card>
+
+  <card id="p1" title="Hydropoint">
+    <p>
+      <b>Hydropoint</b><br/>
+      [IoT - PKM 2026]<br/>
+      Sistem pemurnian air hujan pintar bertenaga surya dengan ESP32, filtrasi bertahap, UV, dan monitoring IoT, ditujukan untuk wilayah 3T.
+    </p>
+    <p><a href="#projects">Kembali</a></p>
+  </card>
+
+  <card id="p2" title="PartKu">
+    <p>
+      <b>PartKu</b><br/>
+      [PHP - MySQL]<br/>
+      Marketplace suku cadang otomotif multi-role: penjual &amp; pembeli, keranjang, booking, pelacakan status real-time, dan integrasi WhatsApp.
+    </p>
+    <p><a href="#projects">Kembali</a></p>
+  </card>
+
+  <card id="p3" title="Struk App">
+    <p>
+      <b>Struk App</b><br/>
+      [PHP - MySQL]<br/>
+      Aplikasi manajemen operasional restoran untuk mengelola menu, pesanan, dan transaksi.
+    </p>
+    <p><a href="#projects">Kembali</a></p>
+  </card>
+
+  <card id="p4" title="Belajar C">
+    <p>
+      <b>Belajar C Interaktif</b><br/>
+      [HTML - CSS - JS]<br/>
+      Website belajar pemrograman C dengan gamifikasi dan tampilan gelap ala VS Code.
+    </p>
+    <p><a href="#projects">Kembali</a></p>
+  </card>
+
+  <card id="p5" title="Starfall">
+    <p>
+      <b>Echoes of Starfall</b><br/>
+      [Ren'Py - Visual Novel]<br/>
+      Visual novel lengkap yang dibuat dari nol, dengan seni dan audio prosedural.
+    </p>
+    <p><a href="#projects">Kembali</a></p>
+  </card>
+
+  <card id="p6" title="Aryo Blitar">
+    <p>
+      <b>Rebut Payung Aryo Blitar</b><br/>
+      [Ren'Py - Narasi Budaya]<br/>
+      Cerita bercabang bertema budaya Jawa, diubah dari flowchart menjadi script Ren'Py.
+    </p>
+    <p><a href="#projects">Kembali</a></p>
+  </card>
+
+  <card id="p7" title="Hackathon">
+    <p>
+      <b>PENS NextGen Hackathon</b><br/>
+      [Event - 2027]<br/>
+      Terlibat dalam perencanaan hackathon bertema Digital Innovation for Better Healthcare, termasuk proposal, struktur panitia, anggaran, dan skema sponsor.
+    </p>
+    <p><a href="#projects">Kembali</a></p>
+  </card>
+
+</wml>
